@@ -15,7 +15,7 @@
     "source_url": "https://jobs.lever.co/kitware",
     "url": "https://jobs.lever.co/kitware/86a84190-f0a4-4c66-a04e-799bee215e8a",
     "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "tags": [
       "Lever"
     ]
@@ -36,7 +36,7 @@
     "source_url": "https://jobs.lever.co/kitware",
     "url": "https://jobs.lever.co/kitware/102aa9fd-44bd-4c54-b49c-b15935e058e7",
     "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "tags": [
       "Lever"
     ]
@@ -57,7 +57,7 @@
     "source_url": "https://jobs.lever.co/kitware",
     "url": "https://jobs.lever.co/kitware/7289713c-6882-44cc-8650-72030738b0b3",
     "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "tags": [
       "Lever"
     ]
@@ -78,28 +78,7 @@
     "source_url": "https://jobs.lever.co/kitware",
     "url": "https://jobs.lever.co/kitware/db050983-7500-4b6d-96f5-19b75d5d7515",
     "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
-    "tags": [
-      "Lever"
-    ]
-  },
-  {
-    "id": "j-3e520b2dfecd304f1a11",
-    "title": "Physics-Based Modeling Researcher, Biomedical",
-    "org": "Kitware",
-    "category": "의료 시각화 개발",
-    "type": "풀타임",
-    "location": "Carrboro, North Carolina",
-    "region": "해외",
-    "work_mode": "현장",
-    "korea_eligible": "확인 필요",
-    "visa": "확인 필요",
-    "status": "접수 중",
-    "source": "lever/kitware",
-    "source_url": "https://jobs.lever.co/kitware",
-    "url": "https://jobs.lever.co/kitware/54cc51f3-5804-4e94-92d0-f5264e78fa43",
-    "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "tags": [
       "Lever"
     ]
@@ -120,9 +99,30 @@
     "source_url": "https://www.figma.com/careers/",
     "url": "https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004",
     "first_seen": "2026-11-18",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "tags": [
       "Greenhouse"
+    ]
+  },
+  {
+    "id": "j-3e520b2dfecd304f1a11",
+    "title": "Physics-Based Modeling Researcher, Biomedical",
+    "org": "Kitware",
+    "category": "의료 시각화 개발",
+    "type": "풀타임",
+    "location": "Carrboro, North Carolina",
+    "region": "해외",
+    "work_mode": "현장",
+    "korea_eligible": "확인 필요",
+    "visa": "확인 필요",
+    "status": "마감",
+    "source": "lever/kitware",
+    "source_url": "https://jobs.lever.co/kitware",
+    "url": "https://jobs.lever.co/kitware/54cc51f3-5804-4e94-92d0-f5264e78fa43",
+    "first_seen": "2026-11-18",
+    "last_checked": "2026-12-23",
+    "tags": [
+      "Lever"
     ]
   }
 ]
